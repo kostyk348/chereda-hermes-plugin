@@ -7,7 +7,7 @@
 ### Череда для Hermes: петли обязательств вместо карточек
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/chereda-hermes-plugin?sort=semver&color=0ea5e9&label=release)](https://github.com/kostyk348/chereda-hermes-plugin/releases)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/chereda-hermes-plugin/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/chereda-hermes-plugin/blob/master/LICENSE)
 [![Language](https://img.shields.io/badge/lang-JavaScript-blueviolet)](https://github.com/kostyk348/chereda-hermes-plugin)
 
 </div>
