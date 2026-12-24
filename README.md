@@ -7,7 +7,7 @@
 ### Череда для Hermes: петли обязательств вместо карточек
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/chereda-hermes-plugin?sort=semver&color=0ea5e9&label=release)](https://github.com/kostyk348/chereda-hermes-plugin/releases)
-[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/kostyk348/chereda-hermes-plugin/blob/master/LICENSE)
+[![License: MITPA-1.1](https://img.shields.io/badge/license-MITPA--1.1-red.svg)](https://github.com/kostyk348/chereda-hermes-plugin/blob/master/LICENSE)
 [![Language](https://img.shields.io/badge/lang-JavaScript-blueviolet)](https://github.com/kostyk348/chereda-hermes-plugin)
 
 </div>
@@ -72,7 +72,7 @@ bridge both look the binary up the same way: `CHEREDA_BIN`, then `череда`/
 python3 -m unittest discover -s tests -v
 ```
 
-MIT.
+MITPA-1.1.
 
 ## Что нужно
 
@@ -135,4 +135,4 @@ MIT.
 
 ## Лицензия
 
-MIT.
+MITPA-1.1.
